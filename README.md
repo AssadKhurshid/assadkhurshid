@@ -9,7 +9,7 @@
   <img src="https://komarev.com/ghpvc/?username=AssadKhurshid&style=for-the-badge&color=3fb950&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
-I build computer vision systems that work on real data and run outside a notebook: finding and classifying buildings from above, and making models fast enough for small hardware.
+I build computer vision systems that work on real data and run outside a notebook: spotting defects in product images, counting objects in video, and finding buildings from above.
 
 ## Now
 
@@ -24,10 +24,11 @@ I build computer vision systems that work on real data and run outside a noteboo
 
 | Project | Area | What it does | Status |
 | --- | --- | --- | --- |
+| [**industrial-defect-detection**](https://github.com/AssadKhurshid/industrial-defect-detection) | Computer Vision | Visual inspection on MVTec AD: OpenCV baseline vs PatchCore (AUROC 0.740 → 0.988), ONNX on CPU, FastAPI + Docker | ![Done](https://img.shields.io/badge/done-22C55E?style=flat-square) |
 | [**yolo-video-analytics**](https://github.com/AssadKhurshid/yolo-video-analytics) | Computer Vision | Detection + tracking for line counting and zone occupancy, as a CLI, an API and a Docker image | ![Done](https://img.shields.io/badge/done-22C55E?style=flat-square) |
-| **aerial-building-segmentation** | Computer Vision | Building footprints from open aerial imagery, exported as GeoJSON | ![Starts Dec 2026](https://img.shields.io/badge/starts-Dec%202026-6E857B?style=flat-square) |
-| **geo-agent** | Agentic AI | LLM agent that calls my segmentation model as a tool to answer map questions | ![Spring 2027](https://img.shields.io/badge/planned-spring%202027-6E857B?style=flat-square) |
-| **edge-vision-benchmark** | Edge AI | FP32 vs INT8 ONNX on small hardware: latency, size and accuracy | ![Summer 2027](https://img.shields.io/badge/planned-summer%202027-6E857B?style=flat-square) |
+| **document-qa** | GenAI | Question answering over long documents with retrieval: FastAPI + TypeScript on Azure, with a retrieval eval set | ![Starts Dec 2026](https://img.shields.io/badge/starts-Dec%202026-6E857B?style=flat-square) |
+| **sensor-anomaly-detection** | Time series | Machine sensor data: FFT features, seasonal-naive baseline vs XGBoost/LSTM, SQL + dashboard | ![Starts Jan 2027](https://img.shields.io/badge/starts-Jan%202027-6E857B?style=flat-square) |
+| [**aerial-building-segmentation**](https://github.com/AssadKhurshid/aerial-building-segmentation) | Computer Vision | Building footprints from open aerial imagery, tested on a city the model never saw (Vienna) | ![Mar 2027](https://img.shields.io/badge/planned-Mar%202027-6E857B?style=flat-square) |
 
 ## Tech
 
